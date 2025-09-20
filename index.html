@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAGE MODE - ระบายอารมณ์</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="matrix-bg"></div>
+    <div class="container">
+        <header class="header">
+            <h1 class="title glitch" data-text="RAGE MODE">RAGE MODE</h1>
+            <p class="subtitle">ระบายอารมณ์ความรู้สึก • By Surachat Nadidankang</p>
+        </header>
+
+        <main class="main-content">
+            <div class="vent-section">
+                <div class="section-header">
+                    <h2>💀 โซนระเบิดความโกรธ 💀</h2>
+                    <p>ปล่อยความโกรธออกมาให้หมด!</p>
+                </div>
+                
+                <div class="anger-meter">
+                    <div class="meter-label">ANGER LEVEL</div>
+                    <div class="meter-bar">
+                        <div class="meter-fill" id="angerMeter"></div>
+                    </div>
+                    <div class="meter-text" id="angerText">0%</div>
+                </div>
+
+                <textarea 
+                    id="ventText" 
+                    class="vent-input" 
+                    placeholder="พิมพ์ความโกรธ ความหงุดหงิด ทุกอย่างที่อยากจะด่าออกมาให้หมด... 
+งานห่วย หัวหน้าโง่ เพื่อนร่วมงานเซ็งๆ ระบบงานแย่ ลูกค้าบ้า ทุกอย่างที่ทำให้เราโมโห!!! 
+
+ที่นี่ปลอดภัย ไม่มีใครรู้ ระเบิดความโกรธออกมาได้เต็มที่!"
+                    rows="10"></textarea>
+
+                <div class="action-buttons">
+                    <button class="btn btn-rage" id="rageBtn">
+                        🔥 RELEASE FURY 🔥
+                    </button>
+                    <button class="btn btn-destroy" id="destroyBtn">
+                        💥 DESTROY ALL 💥
+                    </button>
+                    <button class="btn btn-calm" id="calmBtn">
+                        ✨ FIND PEACE ✨
+                    </button>
+                </div>
+            </div>
+
+            <div class="stats-section">
+                <h3>📊 สถิติการระบาย</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number" id="totalWords">0</span>
+                        <span class="stat-label">คำที่ระบาย</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="rageCount">0</span>
+                        <span class="stat-label">ครั้งที่โกรธ</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="calmCount">0</span>
+                        <span class="stat-label">ครั้งที่สงบ</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quotes-section">
+                <h3>🗯️ คำคมปลอบใจ</h3>
+                <div class="quote-display" id="quoteDisplay">
+                    "ความโกรธเป็นกรด ทำลายภาชนะที่บรรจุมากกว่าสิ่งที่เราหลั่งใส่"
+                </div>
+                <button class="btn btn-quote" id="newQuoteBtn">คำคมใหม่</button>
+            </div>
+        </main>
+    </div>
+
+    <div class="particles" id="particles"></div>
+    <script src="script.js"></script>
+</body>
+</html>
